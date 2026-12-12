@@ -1,0 +1,10 @@
+{
+  "name": "تخته هوشمند یاسمین نعیماوی",
+  "short_name": "تخته یاسمین",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#f2f5fa",
+  "theme_color": "#f5f7fb"
+}
